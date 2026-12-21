@@ -1,6 +1,8 @@
 name: Rebuild USI
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '0 6 * * *'
   push:
     paths:
       - 'data/**'
@@ -20,12 +22,17 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install -r requirements.txt
-      - run: python src/model.py
+      - run: python src/fetch_data.py
+      - name: Rebuild if needed
         env:
           OPENBLAS_NUM_THREADS: '1'
+        run: |
+          if [ "${{ github.event_name }}" != schedule ] || ! git diff --quiet -- data; then
+            python src/model.py
+          fi
       - run: |
           git config user.name 'usi-bot'
           git config user.email 'usi-bot@users.noreply.github.com'
-          git add docs
+          git add data docs
           git diff --cached --quiet || git commit -m 'Update USI forecast'
           git push
