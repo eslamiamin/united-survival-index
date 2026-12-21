@@ -9,7 +9,23 @@ KEY = ['HomeTeam','AwayTeam']
 BASE = 'https://www.football-data.co.uk/'
 def download(path):
     with urlopen(Request(BASE+path, headers={'User-Agent':'USI research project'}), timeout=45) as r:
-        return pd.read_csv(BytesIO(r.read()), encoding='latin1')
+        payload = r.read()
+    return parse_csv(payload, path)
+
+def parse_csv(payload, path):
+    try:
+        raw = pd.read_csv(BytesIO(payload), encoding='utf-8-sig')
+    except UnicodeDecodeError:
+        raw = pd.read_csv(BytesIO(payload), encoding='cp1252')
+    raw.columns = [str(c).replace('ï»¿', '').replace('\ufeff', '').strip() for c in raw.columns]
+    required = {'Div', 'Date', 'HomeTeam', 'AwayTeam'}
+    if path != 'fixtures.csv':
+        required.update(['FTHG', 'FTAG'])
+    missing = required - set(raw.columns)
+    if missing:
+        raise ValueError(f'{path}: missing columns {sorted(missing)}; received {list(raw.columns)[:20]}')
+    print(f'{path}: {len(raw)} rows; CSV schema validated')
+    return raw
 def merge(old, raw):
     teams = set(old.HomeTeam)|set(old.AwayTeam)
     new = raw.loc[raw.Div.eq('E0'), COLS].dropna(subset=['FTHG','FTAG']).copy()
