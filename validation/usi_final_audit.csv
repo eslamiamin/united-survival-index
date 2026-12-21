@@ -1,0 +1,561 @@
+season,model,team,probability,relegated
+2012,fixed,Arsenal,0.0,0.0
+2012,fixed,Aston Villa,0.4262,0.0
+2012,fixed,Chelsea,0.0,0.0
+2012,fixed,Everton,0.0,0.0
+2012,fixed,Fulham,0.0135,0.0
+2012,fixed,Liverpool,0.0013,0.0
+2012,fixed,Man City,0.0,0.0
+2012,fixed,Man United,0.0,0.0
+2012,fixed,Newcastle,0.0755,0.0
+2012,fixed,Norwich,0.0219,0.0
+2012,fixed,QPR,0.8688,1.0
+2012,fixed,Reading,0.6609,1.0
+2012,fixed,Southampton,0.3477,0.0
+2012,fixed,Stoke,0.0041,0.0
+2012,fixed,Sunderland,0.159,0.0
+2012,fixed,Swansea,0.0051,0.0
+2012,fixed,Tottenham,0.0001,0.0
+2012,fixed,West Brom,0.0013,0.0
+2012,fixed,West Ham,0.0027,0.0
+2012,fixed,Wigan,0.4119,1.0
+2012,uncertain,Arsenal,0.0002,0.0
+2012,uncertain,Aston Villa,0.4131,0.0
+2012,uncertain,Chelsea,0.0,0.0
+2012,uncertain,Everton,0.0002,0.0
+2012,uncertain,Fulham,0.0251,0.0
+2012,uncertain,Liverpool,0.0029,0.0
+2012,uncertain,Man City,0.0,0.0
+2012,uncertain,Man United,0.0,0.0
+2012,uncertain,Newcastle,0.1074,0.0
+2012,uncertain,Norwich,0.0371,0.0
+2012,uncertain,QPR,0.8123,1.0
+2012,uncertain,Reading,0.603,1.0
+2012,uncertain,Southampton,0.3615,0.0
+2012,uncertain,Stoke,0.0134,0.0
+2012,uncertain,Sunderland,0.1962,0.0
+2012,uncertain,Swansea,0.0116,0.0
+2012,uncertain,Tottenham,0.0006,0.0
+2012,uncertain,West Brom,0.0059,0.0
+2012,uncertain,West Ham,0.0141,0.0
+2012,uncertain,Wigan,0.3954,1.0
+2013,fixed,Arsenal,0.0,0.0
+2013,fixed,Aston Villa,0.0605,0.0
+2013,fixed,Cardiff,0.235,1.0
+2013,fixed,Chelsea,0.0,0.0
+2013,fixed,Crystal Palace,0.6145,0.0
+2013,fixed,Everton,0.0,0.0
+2013,fixed,Fulham,0.492,1.0
+2013,fixed,Hull,0.0601,0.0
+2013,fixed,Liverpool,0.0,0.0
+2013,fixed,Man City,0.0,0.0
+2013,fixed,Man United,0.0,0.0
+2013,fixed,Newcastle,0.0025,0.0
+2013,fixed,Norwich,0.1793,1.0
+2013,fixed,Southampton,0.0019,0.0
+2013,fixed,Stoke,0.0966,0.0
+2013,fixed,Sunderland,0.8251,0.0
+2013,fixed,Swansea,0.0253,0.0
+2013,fixed,Tottenham,0.0,0.0
+2013,fixed,West Brom,0.1178,0.0
+2013,fixed,West Ham,0.2894,0.0
+2013,uncertain,Arsenal,0.0,0.0
+2013,uncertain,Aston Villa,0.08,0.0
+2013,uncertain,Cardiff,0.2593,1.0
+2013,uncertain,Chelsea,0.0,0.0
+2013,uncertain,Crystal Palace,0.5498,0.0
+2013,uncertain,Everton,0.0,0.0
+2013,uncertain,Fulham,0.4502,1.0
+2013,uncertain,Hull,0.102,0.0
+2013,uncertain,Liverpool,0.0,0.0
+2013,uncertain,Man City,0.0,0.0
+2013,uncertain,Man United,0.0,0.0
+2013,uncertain,Newcastle,0.006,0.0
+2013,uncertain,Norwich,0.193,1.0
+2013,uncertain,Southampton,0.0048,0.0
+2013,uncertain,Stoke,0.1213,0.0
+2013,uncertain,Sunderland,0.7622,0.0
+2013,uncertain,Swansea,0.0411,0.0
+2013,uncertain,Tottenham,0.0002,0.0
+2013,uncertain,West Brom,0.1397,0.0
+2013,uncertain,West Ham,0.2904,0.0
+2014,fixed,Arsenal,0.0,0.0
+2014,fixed,Aston Villa,0.1828,0.0
+2014,fixed,Burnley,0.6421,1.0
+2014,fixed,Chelsea,0.0,0.0
+2014,fixed,Crystal Palace,0.2085,0.0
+2014,fixed,Everton,0.0012,0.0
+2014,fixed,Hull,0.4391,1.0
+2014,fixed,Leicester,0.714,0.0
+2014,fixed,Liverpool,0.0004,0.0
+2014,fixed,Man City,0.0,0.0
+2014,fixed,Man United,0.0,0.0
+2014,fixed,Newcastle,0.0174,0.0
+2014,fixed,QPR,0.3682,1.0
+2014,fixed,Southampton,0.0,0.0
+2014,fixed,Stoke,0.0271,0.0
+2014,fixed,Sunderland,0.2446,0.0
+2014,fixed,Swansea,0.0044,0.0
+2014,fixed,Tottenham,0.001,0.0
+2014,fixed,West Brom,0.1489,0.0
+2014,fixed,West Ham,0.0003,0.0
+2014,uncertain,Arsenal,0.0001,0.0
+2014,uncertain,Aston Villa,0.2005,0.0
+2014,uncertain,Burnley,0.5815,1.0
+2014,uncertain,Chelsea,0.0,0.0
+2014,uncertain,Crystal Palace,0.2328,0.0
+2014,uncertain,Everton,0.0041,0.0
+2014,uncertain,Hull,0.4279,1.0
+2014,uncertain,Leicester,0.6444,0.0
+2014,uncertain,Liverpool,0.001,0.0
+2014,uncertain,Man City,0.0,0.0
+2014,uncertain,Man United,0.0,0.0
+2014,uncertain,Newcastle,0.0307,0.0
+2014,uncertain,QPR,0.3726,1.0
+2014,uncertain,Southampton,0.0002,0.0
+2014,uncertain,Stoke,0.052,0.0
+2014,uncertain,Sunderland,0.2603,0.0
+2014,uncertain,Swansea,0.0115,0.0
+2014,uncertain,Tottenham,0.0033,0.0
+2014,uncertain,West Brom,0.1768,0.0
+2014,uncertain,West Ham,0.0003,0.0
+2015,fixed,Arsenal,0.0,0.0
+2015,fixed,Aston Villa,0.9292,1.0
+2015,fixed,Bournemouth,0.3073,0.0
+2015,fixed,Chelsea,0.0075,0.0
+2015,fixed,Crystal Palace,0.0003,0.0
+2015,fixed,Everton,0.0009,0.0
+2015,fixed,Leicester,0.0,0.0
+2015,fixed,Liverpool,0.0004,0.0
+2015,fixed,Man City,0.0,0.0
+2015,fixed,Man United,0.0,0.0
+2015,fixed,Newcastle,0.3947,1.0
+2015,fixed,Norwich,0.3548,1.0
+2015,fixed,Southampton,0.0016,0.0
+2015,fixed,Stoke,0.0021,0.0
+2015,fixed,Sunderland,0.6909,0.0
+2015,fixed,Swansea,0.2792,0.0
+2015,fixed,Tottenham,0.0001,0.0
+2015,fixed,Watford,0.0003,0.0
+2015,fixed,West Brom,0.0289,0.0
+2015,fixed,West Ham,0.0018,0.0
+2015,uncertain,Arsenal,0.0,0.0
+2015,uncertain,Aston Villa,0.8809,1.0
+2015,uncertain,Bournemouth,0.3378,0.0
+2015,uncertain,Chelsea,0.0191,0.0
+2015,uncertain,Crystal Palace,0.0005,0.0
+2015,uncertain,Everton,0.0029,0.0
+2015,uncertain,Leicester,0.0,0.0
+2015,uncertain,Liverpool,0.0043,0.0
+2015,uncertain,Man City,0.0,0.0
+2015,uncertain,Man United,0.0001,0.0
+2015,uncertain,Newcastle,0.3768,1.0
+2015,uncertain,Norwich,0.3723,1.0
+2015,uncertain,Southampton,0.0053,0.0
+2015,uncertain,Stoke,0.0054,0.0
+2015,uncertain,Sunderland,0.6401,0.0
+2015,uncertain,Swansea,0.292,0.0
+2015,uncertain,Tottenham,0.0005,0.0
+2015,uncertain,Watford,0.0047,0.0
+2015,uncertain,West Brom,0.0511,0.0
+2015,uncertain,West Ham,0.0062,0.0
+2016,fixed,Arsenal,0.0,0.0
+2016,fixed,Bournemouth,0.046,0.0
+2016,fixed,Burnley,0.3147,0.0
+2016,fixed,Chelsea,0.0,0.0
+2016,fixed,Crystal Palace,0.2249,0.0
+2016,fixed,Everton,0.0042,0.0
+2016,fixed,Hull,0.9206,1.0
+2016,fixed,Leicester,0.0088,0.0
+2016,fixed,Liverpool,0.0,0.0
+2016,fixed,Man City,0.0,0.0
+2016,fixed,Man United,0.0,0.0
+2016,fixed,Middlesbrough,0.1732,1.0
+2016,fixed,Southampton,0.0012,0.0
+2016,fixed,Stoke,0.0956,0.0
+2016,fixed,Sunderland,0.6504,1.0
+2016,fixed,Swansea,0.4498,0.0
+2016,fixed,Tottenham,0.0,0.0
+2016,fixed,Watford,0.0481,0.0
+2016,fixed,West Brom,0.0052,0.0
+2016,fixed,West Ham,0.0573,0.0
+2016,uncertain,Arsenal,0.0,0.0
+2016,uncertain,Bournemouth,0.069,0.0
+2016,uncertain,Burnley,0.3238,0.0
+2016,uncertain,Chelsea,0.0,0.0
+2016,uncertain,Crystal Palace,0.2383,0.0
+2016,uncertain,Everton,0.0104,0.0
+2016,uncertain,Hull,0.836,1.0
+2016,uncertain,Leicester,0.0168,0.0
+2016,uncertain,Liverpool,0.0,0.0
+2016,uncertain,Man City,0.0,0.0
+2016,uncertain,Man United,0.0,0.0
+2016,uncertain,Middlesbrough,0.2186,1.0
+2016,uncertain,Southampton,0.0058,0.0
+2016,uncertain,Stoke,0.117,0.0
+2016,uncertain,Sunderland,0.5887,1.0
+2016,uncertain,Swansea,0.4144,0.0
+2016,uncertain,Tottenham,0.0,0.0
+2016,uncertain,Watford,0.0698,0.0
+2016,uncertain,West Brom,0.0114,0.0
+2016,uncertain,West Ham,0.08,0.0
+2017,fixed,Arsenal,0.0,0.0
+2017,fixed,Bournemouth,0.0868,0.0
+2017,fixed,Brighton,0.1233,0.0
+2017,fixed,Burnley,0.0001,0.0
+2017,fixed,Chelsea,0.0,0.0
+2017,fixed,Crystal Palace,0.5992,0.0
+2017,fixed,Everton,0.0088,0.0
+2017,fixed,Huddersfield,0.2151,0.0
+2017,fixed,Leicester,0.0007,0.0
+2017,fixed,Liverpool,0.0,0.0
+2017,fixed,Man City,0.0,0.0
+2017,fixed,Man United,0.0,0.0
+2017,fixed,Newcastle,0.3292,0.0
+2017,fixed,Southampton,0.0565,0.0
+2017,fixed,Stoke,0.223,1.0
+2017,fixed,Swansea,0.5607,1.0
+2017,fixed,Tottenham,0.0,0.0
+2017,fixed,Watford,0.0066,0.0
+2017,fixed,West Brom,0.3757,1.0
+2017,fixed,West Ham,0.4143,0.0
+2017,uncertain,Arsenal,0.0,0.0
+2017,uncertain,Bournemouth,0.1068,0.0
+2017,uncertain,Brighton,0.1659,0.0
+2017,uncertain,Burnley,0.0005,0.0
+2017,uncertain,Chelsea,0.0,0.0
+2017,uncertain,Crystal Palace,0.5515,0.0
+2017,uncertain,Everton,0.0178,0.0
+2017,uncertain,Huddersfield,0.2374,0.0
+2017,uncertain,Leicester,0.0027,0.0
+2017,uncertain,Liverpool,0.0,0.0
+2017,uncertain,Man City,0.0,0.0
+2017,uncertain,Man United,0.0,0.0
+2017,uncertain,Newcastle,0.3346,0.0
+2017,uncertain,Southampton,0.0731,0.0
+2017,uncertain,Stoke,0.239,1.0
+2017,uncertain,Swansea,0.5073,1.0
+2017,uncertain,Tottenham,0.0,0.0
+2017,uncertain,Watford,0.0146,0.0
+2017,uncertain,West Brom,0.3616,1.0
+2017,uncertain,West Ham,0.3872,0.0
+2018,fixed,Arsenal,0.0,0.0
+2018,fixed,Bournemouth,0.0016,0.0
+2018,fixed,Brighton,0.0067,0.0
+2018,fixed,Burnley,0.3305,0.0
+2018,fixed,Cardiff,0.313,1.0
+2018,fixed,Chelsea,0.0,0.0
+2018,fixed,Crystal Palace,0.1395,0.0
+2018,fixed,Everton,0.001,0.0
+2018,fixed,Fulham,0.8279,1.0
+2018,fixed,Huddersfield,0.6679,1.0
+2018,fixed,Leicester,0.0011,0.0
+2018,fixed,Liverpool,0.0,0.0
+2018,fixed,Man City,0.0,0.0
+2018,fixed,Man United,0.0,0.0
+2018,fixed,Newcastle,0.1117,0.0
+2018,fixed,Southampton,0.5912,0.0
+2018,fixed,Tottenham,0.0,0.0
+2018,fixed,Watford,0.0058,0.0
+2018,fixed,West Ham,0.0016,0.0
+2018,fixed,Wolves,0.0005,0.0
+2018,uncertain,Arsenal,0.0,0.0
+2018,uncertain,Bournemouth,0.0045,0.0
+2018,uncertain,Brighton,0.0196,0.0
+2018,uncertain,Burnley,0.3531,0.0
+2018,uncertain,Cardiff,0.3446,1.0
+2018,uncertain,Chelsea,0.0,0.0
+2018,uncertain,Crystal Palace,0.1686,0.0
+2018,uncertain,Everton,0.0033,0.0
+2018,uncertain,Fulham,0.749,1.0
+2018,uncertain,Huddersfield,0.6346,1.0
+2018,uncertain,Leicester,0.003,0.0
+2018,uncertain,Liverpool,0.0,0.0
+2018,uncertain,Man City,0.0,0.0
+2018,uncertain,Man United,0.0,0.0
+2018,uncertain,Newcastle,0.1481,0.0
+2018,uncertain,Southampton,0.5476,0.0
+2018,uncertain,Tottenham,0.0,0.0
+2018,uncertain,Watford,0.0121,0.0
+2018,uncertain,West Ham,0.0066,0.0
+2018,uncertain,Wolves,0.0053,0.0
+2019,fixed,Arsenal,0.0067,0.0
+2019,fixed,Aston Villa,0.0791,0.0
+2019,fixed,Bournemouth,0.1552,1.0
+2019,fixed,Brighton,0.089,0.0
+2019,fixed,Burnley,0.1662,0.0
+2019,fixed,Chelsea,0.0,0.0
+2019,fixed,Crystal Palace,0.0077,0.0
+2019,fixed,Everton,0.0539,0.0
+2019,fixed,Leicester,0.0,0.0
+2019,fixed,Liverpool,0.0,0.0
+2019,fixed,Man City,0.0,0.0
+2019,fixed,Man United,0.0003,0.0
+2019,fixed,Newcastle,0.017,0.0
+2019,fixed,Norwich,0.8801,1.0
+2019,fixed,Sheffield United,0.0022,0.0
+2019,fixed,Southampton,0.4769,0.0
+2019,fixed,Tottenham,0.0,0.0
+2019,fixed,Watford,0.947,1.0
+2019,fixed,West Ham,0.1184,0.0
+2019,fixed,Wolves,0.0003,0.0
+2019,uncertain,Arsenal,0.0168,0.0
+2019,uncertain,Aston Villa,0.124,0.0
+2019,uncertain,Bournemouth,0.1728,1.0
+2019,uncertain,Brighton,0.1093,0.0
+2019,uncertain,Burnley,0.1826,0.0
+2019,uncertain,Chelsea,0.0,0.0
+2019,uncertain,Crystal Palace,0.0136,0.0
+2019,uncertain,Everton,0.0707,0.0
+2019,uncertain,Leicester,0.0,0.0
+2019,uncertain,Liverpool,0.0,0.0
+2019,uncertain,Man City,0.0,0.0
+2019,uncertain,Man United,0.0012,0.0
+2019,uncertain,Newcastle,0.0309,0.0
+2019,uncertain,Norwich,0.7819,1.0
+2019,uncertain,Sheffield United,0.012,0.0
+2019,uncertain,Southampton,0.4324,0.0
+2019,uncertain,Tottenham,0.0006,0.0
+2019,uncertain,Watford,0.9039,1.0
+2019,uncertain,West Ham,0.1443,0.0
+2019,uncertain,Wolves,0.003,0.0
+2020,fixed,Arsenal,0.0013,0.0
+2020,fixed,Aston Villa,0.0,0.0
+2020,fixed,Brighton,0.3216,0.0
+2020,fixed,Burnley,0.1782,0.0
+2020,fixed,Chelsea,0.0,0.0
+2020,fixed,Crystal Palace,0.0479,0.0
+2020,fixed,Everton,0.0,0.0
+2020,fixed,Fulham,0.4633,1.0
+2020,fixed,Leeds,0.0021,0.0
+2020,fixed,Leicester,0.0,0.0
+2020,fixed,Liverpool,0.0,0.0
+2020,fixed,Man City,0.0,0.0
+2020,fixed,Man United,0.0,0.0
+2020,fixed,Newcastle,0.0463,0.0
+2020,fixed,Sheffield United,0.9704,1.0
+2020,fixed,Southampton,0.0002,0.0
+2020,fixed,Tottenham,0.0,0.0
+2020,fixed,West Brom,0.9666,1.0
+2020,fixed,West Ham,0.0003,0.0
+2020,fixed,Wolves,0.0018,0.0
+2020,uncertain,Arsenal,0.0048,0.0
+2020,uncertain,Aston Villa,0.0009,0.0
+2020,uncertain,Brighton,0.3176,0.0
+2020,uncertain,Burnley,0.1945,0.0
+2020,uncertain,Chelsea,0.0,0.0
+2020,uncertain,Crystal Palace,0.0728,0.0
+2020,uncertain,Everton,0.0002,0.0
+2020,uncertain,Fulham,0.462,1.0
+2020,uncertain,Leeds,0.0108,0.0
+2020,uncertain,Leicester,0.0,0.0
+2020,uncertain,Liverpool,0.0,0.0
+2020,uncertain,Man City,0.0,0.0
+2020,uncertain,Man United,0.0,0.0
+2020,uncertain,Newcastle,0.066,0.0
+2020,uncertain,Sheffield United,0.9475,1.0
+2020,uncertain,Southampton,0.0011,0.0
+2020,uncertain,Tottenham,0.0,0.0
+2020,uncertain,West Brom,0.9131,1.0
+2020,uncertain,West Ham,0.0021,0.0
+2020,uncertain,Wolves,0.0066,0.0
+2021,fixed,Arsenal,0.0001,0.0
+2021,fixed,Aston Villa,0.0032,0.0
+2021,fixed,Brentford,0.0134,0.0
+2021,fixed,Brighton,0.0053,0.0
+2021,fixed,Burnley,0.4554,1.0
+2021,fixed,Chelsea,0.0,0.0
+2021,fixed,Crystal Palace,0.0398,0.0
+2021,fixed,Everton,0.0497,0.0
+2021,fixed,Leeds,0.0771,0.0
+2021,fixed,Leicester,0.0014,0.0
+2021,fixed,Liverpool,0.0,0.0
+2021,fixed,Man City,0.0,0.0
+2021,fixed,Man United,0.0,0.0
+2021,fixed,Newcastle,0.804,0.0
+2021,fixed,Norwich,0.9778,1.0
+2021,fixed,Southampton,0.2802,0.0
+2021,fixed,Tottenham,0.0001,0.0
+2021,fixed,Watford,0.265,1.0
+2021,fixed,West Ham,0.0,0.0
+2021,fixed,Wolves,0.0275,0.0
+2021,uncertain,Arsenal,0.0008,0.0
+2021,uncertain,Aston Villa,0.0069,0.0
+2021,uncertain,Brentford,0.0348,0.0
+2021,uncertain,Brighton,0.017,0.0
+2021,uncertain,Burnley,0.4377,1.0
+2021,uncertain,Chelsea,0.0,0.0
+2021,uncertain,Crystal Palace,0.0601,0.0
+2021,uncertain,Everton,0.0703,0.0
+2021,uncertain,Leeds,0.093,0.0
+2021,uncertain,Leicester,0.0048,0.0
+2021,uncertain,Liverpool,0.0,0.0
+2021,uncertain,Man City,0.0,0.0
+2021,uncertain,Man United,0.0,0.0
+2021,uncertain,Newcastle,0.7283,0.0
+2021,uncertain,Norwich,0.931,1.0
+2021,uncertain,Southampton,0.2819,0.0
+2021,uncertain,Tottenham,0.0004,0.0
+2021,uncertain,Watford,0.2942,1.0
+2021,uncertain,West Ham,0.0,0.0
+2021,uncertain,Wolves,0.0388,0.0
+2022,fixed,Arsenal,0.0,0.0
+2022,fixed,Aston Villa,0.0273,0.0
+2022,fixed,Bournemouth,0.3124,0.0
+2022,fixed,Brentford,0.0024,0.0
+2022,fixed,Brighton,0.0,0.0
+2022,fixed,Chelsea,0.0,0.0
+2022,fixed,Crystal Palace,0.0155,0.0
+2022,fixed,Everton,0.3562,0.0
+2022,fixed,Fulham,0.0009,0.0
+2022,fixed,Leeds,0.2911,1.0
+2022,fixed,Leicester,0.0366,1.0
+2022,fixed,Liverpool,0.0,0.0
+2022,fixed,Man City,0.0,0.0
+2022,fixed,Man United,0.0,0.0
+2022,fixed,Newcastle,0.0,0.0
+2022,fixed,Nott'm Forest,0.7241,0.0
+2022,fixed,Southampton,0.5347,1.0
+2022,fixed,Tottenham,0.0,0.0
+2022,fixed,West Ham,0.1543,0.0
+2022,fixed,Wolves,0.5445,0.0
+2022,uncertain,Arsenal,0.0,0.0
+2022,uncertain,Aston Villa,0.049,0.0
+2022,uncertain,Bournemouth,0.3309,0.0
+2022,uncertain,Brentford,0.0054,0.0
+2022,uncertain,Brighton,0.0008,0.0
+2022,uncertain,Chelsea,0.0,0.0
+2022,uncertain,Crystal Palace,0.0282,0.0
+2022,uncertain,Everton,0.3709,0.0
+2022,uncertain,Fulham,0.0061,0.0
+2022,uncertain,Leeds,0.2987,1.0
+2022,uncertain,Leicester,0.0554,1.0
+2022,uncertain,Liverpool,0.0,0.0
+2022,uncertain,Man City,0.0,0.0
+2022,uncertain,Man United,0.0,0.0
+2022,uncertain,Newcastle,0.0,0.0
+2022,uncertain,Nott'm Forest,0.6556,0.0
+2022,uncertain,Southampton,0.5084,1.0
+2022,uncertain,Tottenham,0.0,0.0
+2022,uncertain,West Ham,0.1862,0.0
+2022,uncertain,Wolves,0.5044,0.0
+2023,fixed,Arsenal,0.0,0.0
+2023,fixed,Aston Villa,0.0,0.0
+2023,fixed,Bournemouth,0.0777,0.0
+2023,fixed,Brentford,0.0024,0.0
+2023,fixed,Brighton,0.0,0.0
+2023,fixed,Burnley,0.8629,1.0
+2023,fixed,Chelsea,0.0027,0.0
+2023,fixed,Crystal Palace,0.1389,0.0
+2023,fixed,Everton,0.0032,0.0
+2023,fixed,Fulham,0.0015,0.0
+2023,fixed,Liverpool,0.0,0.0
+2023,fixed,Luton,0.6087,1.0
+2023,fixed,Man City,0.0,0.0
+2023,fixed,Man United,0.0001,0.0
+2023,fixed,Newcastle,0.0,0.0
+2023,fixed,Nott'm Forest,0.29,0.0
+2023,fixed,Sheffield United,0.9868,1.0
+2023,fixed,Tottenham,0.0,0.0
+2023,fixed,West Ham,0.0014,0.0
+2023,fixed,Wolves,0.0237,0.0
+2023,uncertain,Arsenal,0.0,0.0
+2023,uncertain,Aston Villa,0.0,0.0
+2023,uncertain,Bournemouth,0.1105,0.0
+2023,uncertain,Brentford,0.0063,0.0
+2023,uncertain,Brighton,0.0001,0.0
+2023,uncertain,Burnley,0.7902,1.0
+2023,uncertain,Chelsea,0.0084,0.0
+2023,uncertain,Crystal Palace,0.1715,0.0
+2023,uncertain,Everton,0.012,0.0
+2023,uncertain,Fulham,0.0036,0.0
+2023,uncertain,Liverpool,0.0,0.0
+2023,uncertain,Luton,0.576,1.0
+2023,uncertain,Man City,0.0,0.0
+2023,uncertain,Man United,0.0006,0.0
+2023,uncertain,Newcastle,0.0,0.0
+2023,uncertain,Nott'm Forest,0.3195,0.0
+2023,uncertain,Sheffield United,0.9501,1.0
+2023,uncertain,Tottenham,0.0,0.0
+2023,uncertain,West Ham,0.0046,0.0
+2023,uncertain,Wolves,0.0466,0.0
+2024,fixed,Arsenal,0.0,0.0
+2024,fixed,Aston Villa,0.0006,0.0
+2024,fixed,Bournemouth,0.0006,0.0
+2024,fixed,Brentford,0.0044,0.0
+2024,fixed,Brighton,0.0005,0.0
+2024,fixed,Chelsea,0.0,0.0
+2024,fixed,Crystal Palace,0.0306,0.0
+2024,fixed,Everton,0.1465,0.0
+2024,fixed,Fulham,0.001,0.0
+2024,fixed,Ipswich,0.6078,1.0
+2024,fixed,Leicester,0.4916,1.0
+2024,fixed,Liverpool,0.0,0.0
+2024,fixed,Man City,0.0,0.0
+2024,fixed,Man United,0.0016,0.0
+2024,fixed,Newcastle,0.0001,0.0
+2024,fixed,Nott'm Forest,0.0004,0.0
+2024,fixed,Southampton,0.9902,1.0
+2024,fixed,Tottenham,0.0,0.0
+2024,fixed,West Ham,0.0495,0.0
+2024,fixed,Wolves,0.6746,0.0
+2024,uncertain,Arsenal,0.0,0.0
+2024,uncertain,Aston Villa,0.0023,0.0
+2024,uncertain,Bournemouth,0.0024,0.0
+2024,uncertain,Brentford,0.0125,0.0
+2024,uncertain,Brighton,0.0053,0.0
+2024,uncertain,Chelsea,0.0,0.0
+2024,uncertain,Crystal Palace,0.0506,0.0
+2024,uncertain,Everton,0.1927,0.0
+2024,uncertain,Fulham,0.0026,0.0
+2024,uncertain,Ipswich,0.5741,1.0
+2024,uncertain,Leicester,0.4791,1.0
+2024,uncertain,Liverpool,0.0,0.0
+2024,uncertain,Man City,0.0,0.0
+2024,uncertain,Man United,0.0056,0.0
+2024,uncertain,Newcastle,0.0007,0.0
+2024,uncertain,Nott'm Forest,0.0024,0.0
+2024,uncertain,Southampton,0.962,1.0
+2024,uncertain,Tottenham,0.0003,0.0
+2024,uncertain,West Ham,0.0782,0.0
+2024,uncertain,Wolves,0.6292,0.0
+2025,fixed,Arsenal,0.0,0.0
+2025,fixed,Aston Villa,0.0,0.0
+2025,fixed,Bournemouth,0.0093,0.0
+2025,fixed,Brentford,0.0224,0.0
+2025,fixed,Brighton,0.0026,0.0
+2025,fixed,Burnley,0.8862,1.0
+2025,fixed,Chelsea,0.0,0.0
+2025,fixed,Crystal Palace,0.0007,0.0
+2025,fixed,Everton,0.0069,0.0
+2025,fixed,Fulham,0.027,0.0
+2025,fixed,Leeds,0.2754,0.0
+2025,fixed,Liverpool,0.0,0.0
+2025,fixed,Man City,0.0,0.0
+2025,fixed,Man United,0.0035,0.0
+2025,fixed,Newcastle,0.0033,0.0
+2025,fixed,Nott'm Forest,0.0681,0.0
+2025,fixed,Sunderland,0.0005,0.0
+2025,fixed,Tottenham,0.0156,0.0
+2025,fixed,West Ham,0.6804,1.0
+2025,fixed,Wolves,0.9981,1.0
+2025,uncertain,Arsenal,0.0,0.0
+2025,uncertain,Aston Villa,0.0,0.0
+2025,uncertain,Bournemouth,0.0225,0.0
+2025,uncertain,Brentford,0.0418,0.0
+2025,uncertain,Brighton,0.0073,0.0
+2025,uncertain,Burnley,0.7925,1.0
+2025,uncertain,Chelsea,0.0,0.0
+2025,uncertain,Crystal Palace,0.002,0.0
+2025,uncertain,Everton,0.0144,0.0
+2025,uncertain,Fulham,0.0458,0.0
+2025,uncertain,Leeds,0.323,0.0
+2025,uncertain,Liverpool,0.0,0.0
+2025,uncertain,Man City,0.0,0.0
+2025,uncertain,Man United,0.0111,0.0
+2025,uncertain,Newcastle,0.011,0.0
+2025,uncertain,Nott'm Forest,0.0968,0.0
+2025,uncertain,Sunderland,0.0049,0.0
+2025,uncertain,Tottenham,0.0277,0.0
+2025,uncertain,West Ham,0.6076,1.0
+2025,uncertain,Wolves,0.9916,1.0
