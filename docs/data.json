@@ -24,21 +24,21 @@
       },
       {
         "name": "Aston Villa",
-        "risk": 0.00057,
-        "points": 22,
-        "played": 15,
-        "gd": 4
+        "risk": 7e-05,
+        "points": 25,
+        "played": 16,
+        "gd": 6
       },
       {
         "name": "Bournemouth",
-        "risk": 0.00137,
+        "risk": 0.00141,
         "points": 23,
         "played": 16,
         "gd": 0
       },
       {
         "name": "Brentford",
-        "risk": 5e-05,
+        "risk": 6e-05,
         "points": 25,
         "played": 16,
         "gd": 12
@@ -52,56 +52,56 @@
       },
       {
         "name": "Chelsea",
-        "risk": 0.0009,
+        "risk": 0.00218,
         "points": 23,
-        "played": 15,
-        "gd": 3
+        "played": 16,
+        "gd": 1
       },
       {
         "name": "Coventry",
-        "risk": 0.58153,
+        "risk": 0.58048,
         "points": 16,
         "played": 16,
         "gd": -17
       },
       {
         "name": "Crystal Palace",
-        "risk": 0.6375,
+        "risk": 0.64143,
         "points": 12,
         "played": 16,
         "gd": -16
       },
       {
         "name": "Everton",
-        "risk": 0.0504,
+        "risk": 0.04944,
         "points": 18,
         "played": 16,
         "gd": -5
       },
       {
         "name": "Fulham",
-        "risk": 0.33869,
+        "risk": 0.34062,
         "points": 13,
         "played": 16,
         "gd": -8
       },
       {
         "name": "Hull",
-        "risk": 0.00012,
+        "risk": 0.00016,
         "points": 24,
         "played": 16,
         "gd": 6
       },
       {
         "name": "Ipswich",
-        "risk": 0.81774,
+        "risk": 0.81391,
         "points": 12,
         "played": 16,
         "gd": -17
       },
       {
         "name": "Leeds",
-        "risk": 5e-05,
+        "risk": 0.00011,
         "points": 27,
         "played": 16,
         "gd": 10
@@ -122,35 +122,35 @@
       },
       {
         "name": "Man United",
-        "risk": 0.18819,
+        "risk": 0.18898,
         "points": 11,
         "played": 16,
         "gd": -14
       },
       {
         "name": "Newcastle",
-        "risk": 0.00072,
+        "risk": 0.00067,
         "points": 25,
         "played": 16,
         "gd": 4
       },
       {
         "name": "Nott'm Forest",
-        "risk": 0.028,
+        "risk": 0.02748,
         "points": 18,
         "played": 16,
         "gd": -4
       },
       {
         "name": "Sunderland",
-        "risk": 0.3184,
+        "risk": 0.3171,
         "points": 14,
         "played": 16,
         "gd": -11
       },
       {
         "name": "Tottenham",
-        "risk": 0.03577,
+        "risk": 0.0359,
         "points": 20,
         "played": 16,
         "gd": 0
@@ -159,199 +159,199 @@
     "ranks": [
       0.0,
       0.0,
-      3e-05,
-      6e-05,
-      0.0005,
-      0.00103,
-      0.00224,
-      0.00469,
-      0.00898,
-      0.01861,
-      0.03416,
-      0.06227,
-      0.09922,
-      0.134,
-      0.16437,
-      0.15261,
-      0.12904,
-      0.0957,
-      0.06193,
-      0.03056
+      5e-05,
+      0.00011,
+      0.00041,
+      0.00088,
+      0.00205,
+      0.00459,
+      0.00939,
+      0.01899,
+      0.03427,
+      0.06391,
+      0.09732,
+      0.13464,
+      0.16298,
+      0.154,
+      0.12743,
+      0.09561,
+      0.06225,
+      0.03112
     ],
     "curve": [
       {
         "points": 24,
-        "count": 110,
+        "count": 104,
         "survival": 0.0
       },
       {
         "points": 25,
-        "count": 177,
-        "survival": 0.005649717514124294
+        "count": 186,
+        "survival": 0.0
       },
       {
         "points": 26,
-        "count": 280,
+        "count": 244,
         "survival": 0.0
       },
       {
         "points": 27,
-        "count": 403,
-        "survival": 0.0024813895781637717
+        "count": 439,
+        "survival": 0.0
       },
       {
         "points": 28,
-        "count": 603,
-        "survival": 0.003316749585406302
+        "count": 624,
+        "survival": 0.003205128205128205
       },
       {
         "points": 29,
-        "count": 914,
-        "survival": 0.007658643326039387
+        "count": 974,
+        "survival": 0.015400410677618069
       },
       {
         "points": 30,
-        "count": 1252,
-        "survival": 0.02476038338658147
+        "count": 1223,
+        "survival": 0.02616516762060507
       },
       {
         "points": 31,
-        "count": 1670,
-        "survival": 0.0562874251497006
+        "count": 1762,
+        "survival": 0.060158910329171394
       },
       {
         "points": 32,
-        "count": 2249,
-        "survival": 0.10004446420631392
+        "count": 2160,
+        "survival": 0.1111111111111111
       },
       {
         "points": 33,
-        "count": 2838,
-        "survival": 0.21846370683579985
+        "count": 2822,
+        "survival": 0.20163004961020553
       },
       {
         "points": 34,
-        "count": 3597,
-        "survival": 0.3302752293577982
+        "count": 3491,
+        "survival": 0.32913205385276423
       },
       {
         "points": 35,
-        "count": 4201,
-        "survival": 0.4708402761247322
+        "count": 4138,
+        "survival": 0.4683421942967617
       },
       {
         "points": 36,
-        "count": 4841,
-        "survival": 0.6323073745093989
+        "count": 4787,
+        "survival": 0.6202214330478379
       },
       {
         "points": 37,
-        "count": 5401,
-        "survival": 0.7628216996852435
+        "count": 5478,
+        "survival": 0.7535596933187295
       },
       {
         "points": 38,
-        "count": 5749,
-        "survival": 0.8662376065402678
+        "count": 5931,
+        "survival": 0.8661271286460968
       },
       {
         "points": 39,
-        "count": 6281,
-        "survival": 0.932176405031046
+        "count": 6219,
+        "survival": 0.9289274803022994
       },
       {
         "points": 40,
-        "count": 6461,
-        "survival": 0.9671877418356292
+        "count": 6403,
+        "survival": 0.9704825862876777
       },
       {
         "points": 41,
-        "count": 6479,
-        "survival": 0.9901219323969749
+        "count": 6510,
+        "survival": 0.9903225806451613
       },
       {
         "points": 42,
-        "count": 6473,
-        "survival": 0.9962922910551522
+        "count": 6486,
+        "survival": 0.9973789700894233
       },
       {
         "points": 43,
-        "count": 6063,
-        "survival": 0.9988454560448623
+        "count": 6119,
+        "survival": 0.9991828730184671
       },
       {
         "points": 44,
-        "count": 5710,
+        "count": 5720,
         "survival": 1.0
       },
       {
         "points": 45,
-        "count": 5248,
+        "count": 5173,
         "survival": 1.0
       },
       {
         "points": 46,
-        "count": 4597,
+        "count": 4645,
         "survival": 1.0
       },
       {
         "points": 47,
-        "count": 4007,
+        "count": 4123,
         "survival": 1.0
       },
       {
         "points": 48,
-        "count": 3313,
+        "count": 3298,
         "survival": 1.0
       },
       {
         "points": 49,
-        "count": 2718,
+        "count": 2702,
         "survival": 1.0
       },
       {
         "points": 50,
-        "count": 2266,
+        "count": 2143,
         "survival": 1.0
       },
       {
         "points": 51,
-        "count": 1675,
+        "count": 1728,
         "survival": 1.0
       },
       {
         "points": 52,
-        "count": 1289,
+        "count": 1328,
         "survival": 1.0
       },
       {
         "points": 53,
-        "count": 981,
+        "count": 924,
         "survival": 1.0
       },
       {
         "points": 54,
-        "count": 674,
+        "count": 677,
         "survival": 1.0
       },
       {
         "points": 55,
-        "count": 503,
+        "count": 470,
         "survival": 1.0
       },
       {
         "points": 56,
-        "count": 322,
+        "count": 312,
         "survival": 1.0
       },
       {
         "points": 57,
-        "count": 206,
+        "count": 216,
         "survival": 1.0
       },
       {
         "points": 58,
-        "count": 131,
+        "count": 140,
         "survival": 1.0
       }
     ],
@@ -360,321 +360,321 @@
       41.0,
       49.0
     ],
-    "risk": 0.18819,
-    "points": 41.0067,
+    "risk": 0.18898,
+    "points": 41.0003,
     "criticality": [
       {
         "home": "Man United",
         "away": "Crystal Palace",
-        "win": 0.13850920046981122,
-        "draw": 0.22198688855269794,
-        "loss": 0.2931428838164589,
-        "criticality": 0.1546336833466477
-      },
-      {
-        "home": "Man United",
-        "away": "Sunderland",
-        "win": 0.13487103738211567,
-        "draw": 0.21642298537912275,
-        "loss": 0.2790923687991211,
-        "criticality": 0.1442213314170054
-      },
-      {
-        "home": "Man United",
-        "away": "Fulham",
-        "win": 0.13227367509934296,
-        "draw": 0.21462352990415604,
-        "loss": 0.275669687017766,
-        "criticality": 0.14339601191842305
+        "win": 0.13779694690190353,
+        "draw": 0.22510092493229086,
+        "loss": 0.29610027855153204,
+        "criticality": 0.1583033316496285
       },
       {
         "home": "Coventry",
         "away": "Man United",
-        "win": 0.1284580918321207,
-        "draw": 0.20804380838433575,
-        "loss": 0.27175417862569645,
-        "criticality": 0.14329608679357575
+        "win": 0.12721808225945902,
+        "draw": 0.20820451294356512,
+        "loss": 0.27582266142314543,
+        "criticality": 0.1486045791636864
+      },
+      {
+        "home": "Man United",
+        "away": "Fulham",
+        "win": 0.13246712401470329,
+        "draw": 0.21508754293373544,
+        "loss": 0.2781451708707876,
+        "criticality": 0.14567804685608432
       },
       {
         "home": "Ipswich",
         "away": "Man United",
-        "win": 0.1293548584607221,
-        "draw": 0.20811035246355417,
-        "loss": 0.27176322160466465,
-        "criticality": 0.14240836314394256
+        "win": 0.12982477513146942,
+        "draw": 0.20949340344617118,
+        "loss": 0.2730730050933786,
+        "criticality": 0.1432482299619092
+      },
+      {
+        "home": "Man United",
+        "away": "Sunderland",
+        "win": 0.1357583631049042,
+        "draw": 0.2173968253968254,
+        "loss": 0.2769640479360852,
+        "criticality": 0.141205684831181
       },
       {
         "home": "Sunderland",
         "away": "Man United",
-        "win": 0.1209452479338843,
-        "draw": 0.1973156973351488,
-        "loss": 0.2547856640899508,
-        "criticality": 0.1338404161560665
+        "win": 0.1208440395546212,
+        "draw": 0.1972113118617439,
+        "loss": 0.256060648135292,
+        "criticality": 0.1352166085806708
       },
       {
         "home": "Man United",
         "away": "Everton",
-        "win": 0.13501072670846265,
-        "draw": 0.20808636748518206,
-        "loss": 0.26162360322887657,
-        "criticality": 0.12661287652041392
+        "win": 0.13474660897062496,
+        "draw": 0.212708830548926,
+        "loss": 0.2609948011802726,
+        "criticality": 0.12624819220964761
       },
       {
         "home": "Man United",
         "away": "Nott'm Forest",
-        "win": 0.13267565493806863,
-        "draw": 0.20743525480367586,
-        "loss": 0.25623255050090327,
-        "criticality": 0.12355689556283464
-      },
-      {
-        "home": "Tottenham",
-        "away": "Man United",
-        "win": 0.12071693662073132,
-        "draw": 0.19664,
-        "loss": 0.24122163962128176,
-        "criticality": 0.12050470300055044
-      },
-      {
-        "home": "Nott'm Forest",
-        "away": "Man United",
-        "win": 0.11854570550222725,
-        "draw": 0.19018957540023748,
-        "loss": 0.23787729696331725,
-        "criticality": 0.11933159146109
-      },
-      {
-        "home": "Man United",
-        "away": "Chelsea",
-        "win": 0.13327547455326347,
-        "draw": 0.20394402623193092,
-        "loss": 0.2518407662376534,
-        "criticality": 0.11856529168438992
-      },
-      {
-        "home": "Man United",
-        "away": "Hull",
-        "win": 0.12323678109550013,
-        "draw": 0.19820136852394918,
-        "loss": 0.24176677713338857,
-        "criticality": 0.11852999603788844
+        "win": 0.13345180114957658,
+        "draw": 0.20961046584762463,
+        "loss": 0.25568386273675947,
+        "criticality": 0.12223206158718289
       },
       {
         "home": "Man United",
         "away": "Newcastle",
-        "win": 0.13104366591670877,
-        "draw": 0.20728242339467587,
-        "loss": 0.24933710710561596,
-        "criticality": 0.1182934411889072
+        "win": 0.13182236539346526,
+        "draw": 0.2056566542424907,
+        "loss": 0.25134133689046984,
+        "criticality": 0.11951897149700458
+      },
+      {
+        "home": "Nott'm Forest",
+        "away": "Man United",
+        "win": 0.11888574126534467,
+        "draw": 0.1925264012997563,
+        "loss": 0.23804173354735153,
+        "criticality": 0.11915599228200686
+      },
+      {
+        "home": "Tottenham",
+        "away": "Man United",
+        "win": 0.12397045087883161,
+        "draw": 0.19588380666855731,
+        "loss": 0.2421597559145701,
+        "criticality": 0.11818930503573848
       },
       {
         "home": "Man United",
-        "away": "Liverpool",
-        "win": 0.12778524905730032,
-        "draw": 0.19564301365245237,
-        "loss": 0.2433172512713522,
-        "criticality": 0.11553200221405188
+        "away": "Chelsea",
+        "win": 0.13542657100873023,
+        "draw": 0.20722245732825503,
+        "loss": 0.25338139692516254,
+        "criticality": 0.1179548259164323
       },
       {
         "home": "Man United",
-        "away": "Leeds",
-        "win": 0.12990114263705224,
-        "draw": 0.20065123297462573,
-        "loss": 0.24272413024085637,
-        "criticality": 0.11282298760380413
-      },
-      {
-        "home": "Man United",
-        "away": "Brighton",
-        "win": 0.12201346135442917,
-        "draw": 0.19050179952839946,
-        "loss": 0.23357615000674492,
-        "criticality": 0.11156268865231575
+        "away": "Hull",
+        "win": 0.12546463245492373,
+        "draw": 0.1995049699446038,
+        "loss": 0.24149933761072293,
+        "criticality": 0.1160347051557992
       },
       {
         "home": "Man United",
         "away": "Arsenal",
-        "win": 0.11112559190234154,
-        "draw": 0.18382482782977222,
-        "loss": 0.22266193009258406,
-        "criticality": 0.11153633819024251
+        "win": 0.1110289319121166,
+        "draw": 0.17704859721666444,
+        "loss": 0.22676252659379356,
+        "criticality": 0.11573359468167696
       },
       {
-        "home": "Aston Villa",
-        "away": "Man United",
-        "win": 0.11713731899205655,
-        "draw": 0.17771241519996206,
-        "loss": 0.22792244820376353,
-        "criticality": 0.11078512921170698
+        "home": "Man United",
+        "away": "Liverpool",
+        "win": 0.12727893658382808,
+        "draw": 0.20063829787234042,
+        "loss": 0.24296196076390697,
+        "criticality": 0.11568302418007889
+      },
+      {
+        "home": "Man United",
+        "away": "Leeds",
+        "win": 0.13006953240106495,
+        "draw": 0.1996386630532972,
+        "loss": 0.24497935958942318,
+        "criticality": 0.11490982718835824
       },
       {
         "home": "Bournemouth",
         "away": "Man United",
-        "win": 0.11830574488802337,
-        "draw": 0.18918176825919825,
-        "loss": 0.22843780369290573,
-        "criticality": 0.11013205880488236
+        "win": 0.11700284189367159,
+        "draw": 0.1889152666179693,
+        "loss": 0.23118476097640225,
+        "criticality": 0.11418191908273066
+      },
+      {
+        "home": "Aston Villa",
+        "away": "Man United",
+        "win": 0.11527011471440479,
+        "draw": 0.18196503230710756,
+        "loss": 0.2262690898268197,
+        "criticality": 0.11099897511241491
       },
       {
         "home": "Brentford",
         "away": "Man United",
-        "win": 0.11566236058733852,
-        "draw": 0.18020409097149132,
-        "loss": 0.22543732737077468,
-        "criticality": 0.10977496678343616
-      },
-      {
-        "home": "Brighton",
-        "away": "Man United",
-        "win": 0.10881452867104802,
-        "draw": 0.1813859335279164,
-        "loss": 0.21754356141096473,
-        "criticality": 0.10872903273991671
+        "win": 0.11738005176189528,
+        "draw": 0.18318495639534885,
+        "loss": 0.22540619266488868,
+        "criticality": 0.1080261409029934
       },
       {
         "home": "Man City",
         "away": "Man United",
-        "win": 0.10762356883552081,
-        "draw": 0.17408884760395607,
-        "loss": 0.2148477913283381,
-        "criticality": 0.10722422249281728
+        "win": 0.10885680842762388,
+        "draw": 0.17371044646727352,
+        "loss": 0.21601182334166627,
+        "criticality": 0.10715501491404239
+      },
+      {
+        "home": "Man United",
+        "away": "Brighton",
+        "win": 0.1247327156094084,
+        "draw": 0.19181301014098442,
+        "loss": 0.231638292182904,
+        "criticality": 0.10690557657349559
+      },
+      {
+        "home": "Brighton",
+        "away": "Man United",
+        "win": 0.11377786704157461,
+        "draw": 0.17898232157889815,
+        "loss": 0.21813566829068856,
+        "criticality": 0.10435780124911395
       }
     ],
     "scenarios": [
       {
         "scenario": "WWW",
-        "count": 4848,
-        "risk": 0.040635313531353134
+        "count": 4750,
+        "risk": 0.04484210526315789
       },
       {
         "scenario": "WWD",
-        "count": 5158,
-        "risk": 0.08414113997673517
+        "count": 5019,
+        "risk": 0.07850169356445508
       },
       {
         "scenario": "WWL",
-        "count": 14205,
-        "risk": 0.11073565645899332
+        "count": 14022,
+        "risk": 0.10690343745542719
       },
       {
         "scenario": "WDW",
-        "count": 2132,
-        "risk": 0.08067542213883677
+        "count": 2184,
+        "risk": 0.08974358974358974
       },
       {
         "scenario": "WDD",
-        "count": 2224,
-        "risk": 0.1510791366906475
+        "count": 2344,
+        "risk": 0.15443686006825938
       },
       {
         "scenario": "WDL",
-        "count": 6236,
-        "risk": 0.17623476587556125
+        "count": 6275,
+        "risk": 0.17864541832669323
       },
       {
         "scenario": "WLW",
-        "count": 2226,
-        "risk": 0.11590296495956873
+        "count": 2214,
+        "risk": 0.12917795844625113
       },
       {
         "scenario": "WLD",
-        "count": 2278,
-        "risk": 0.1971027216856892
+        "count": 2326,
+        "risk": 0.20077386070507308
       },
       {
         "scenario": "WLL",
-        "count": 6308,
-        "risk": 0.24318325935320229
+        "count": 6448,
+        "risk": 0.2396091811414392
       },
       {
         "scenario": "DWW",
-        "count": 2403,
-        "risk": 0.09238451935081149
+        "count": 2450,
+        "risk": 0.08326530612244898
       },
       {
         "scenario": "DWD",
-        "count": 2679,
-        "risk": 0.14035087719298245
+        "count": 2699,
+        "risk": 0.14338643942200816
       },
       {
         "scenario": "DWL",
         "count": 7418,
-        "risk": 0.17336209220814236
+        "risk": 0.18333782690752223
       },
       {
         "scenario": "DDW",
-        "count": 1133,
-        "risk": 0.13592233009708737
+        "count": 1084,
+        "risk": 0.13745387453874539
       },
       {
         "scenario": "DDD",
-        "count": 1281,
-        "risk": 0.258391881342701
+        "count": 1224,
+        "risk": 0.23366013071895425
       },
       {
         "scenario": "DDL",
-        "count": 3315,
-        "risk": 0.2627450980392157
+        "count": 3252,
+        "risk": 0.2742927429274293
       },
       {
         "scenario": "DLW",
-        "count": 1145,
-        "risk": 0.19825327510917032
+        "count": 1146,
+        "risk": 0.19720767888307156
       },
       {
         "scenario": "DLD",
-        "count": 1223,
-        "risk": 0.294358135731807
+        "count": 1262,
+        "risk": 0.29160063391442154
       },
       {
         "scenario": "DLL",
-        "count": 3343,
-        "risk": 0.3407119353873766
+        "count": 3314,
+        "risk": 0.34007242003621
       },
       {
         "scenario": "LWW",
-        "count": 3179,
-        "risk": 0.1100975149418056
+        "count": 3183,
+        "risk": 0.1137291863022306
       },
       {
         "scenario": "LWD",
-        "count": 3322,
-        "risk": 0.1739915713425647
+        "count": 3410,
+        "risk": 0.175366568914956
       },
       {
         "scenario": "LWL",
-        "count": 9594,
-        "risk": 0.21951219512195122
+        "count": 9392,
+        "risk": 0.22242333901192504
       },
       {
         "scenario": "LDW",
-        "count": 1443,
-        "risk": 0.17117117117117117
+        "count": 1445,
+        "risk": 0.1903114186851211
       },
       {
         "scenario": "LDD",
-        "count": 1523,
-        "risk": 0.2849638870650033
+        "count": 1560,
+        "risk": 0.28717948717948716
       },
       {
         "scenario": "LDL",
-        "count": 4241,
-        "risk": 0.3414289082763499
+        "count": 4257,
+        "risk": 0.33051444679351655
       },
       {
         "scenario": "LLW",
-        "count": 1424,
-        "risk": 0.2401685393258427
+        "count": 1460,
+        "risk": 0.24315068493150685
       },
       {
         "scenario": "LLD",
-        "count": 1554,
-        "risk": 0.35714285714285715
+        "count": 1538,
+        "risk": 0.3361508452535761
       },
       {
         "scenario": "LLL",
-        "count": 4165,
-        "risk": 0.41800720288115245
+        "count": 4324,
+        "risk": 0.4081868640148011
       }
     ]
   },
@@ -703,14 +703,14 @@
       },
       {
         "name": "Aston Villa",
-        "risk": 0.00326,
-        "points": 22,
-        "played": 15,
-        "gd": 4
+        "risk": 0.00068,
+        "points": 25,
+        "played": 16,
+        "gd": 6
       },
       {
         "name": "Bournemouth",
-        "risk": 0.00534,
+        "risk": 0.00521,
         "points": 23,
         "played": 16,
         "gd": 0
@@ -724,70 +724,70 @@
       },
       {
         "name": "Brighton",
-        "risk": 1e-05,
+        "risk": 0.0,
         "points": 30,
         "played": 16,
         "gd": 21
       },
       {
         "name": "Chelsea",
-        "risk": 0.00448,
+        "risk": 0.0081,
         "points": 23,
-        "played": 15,
-        "gd": 3
+        "played": 16,
+        "gd": 1
       },
       {
         "name": "Coventry",
-        "risk": 0.54654,
+        "risk": 0.54081,
         "points": 16,
         "played": 16,
         "gd": -17
       },
       {
         "name": "Crystal Palace",
-        "risk": 0.59927,
+        "risk": 0.59787,
         "points": 12,
         "played": 16,
         "gd": -16
       },
       {
         "name": "Everton",
-        "risk": 0.07871,
+        "risk": 0.07872,
         "points": 18,
         "played": 16,
         "gd": -5
       },
       {
         "name": "Fulham",
-        "risk": 0.35025,
+        "risk": 0.35273,
         "points": 13,
         "played": 16,
         "gd": -8
       },
       {
         "name": "Hull",
-        "risk": 0.00202,
+        "risk": 0.00227,
         "points": 24,
         "played": 16,
         "gd": 6
       },
       {
         "name": "Ipswich",
-        "risk": 0.73746,
+        "risk": 0.73651,
         "points": 12,
         "played": 16,
         "gd": -17
       },
       {
         "name": "Leeds",
-        "risk": 0.0004,
+        "risk": 0.00052,
         "points": 27,
         "played": 16,
         "gd": 10
       },
       {
         "name": "Liverpool",
-        "risk": 0.00016,
+        "risk": 0.00017,
         "points": 29,
         "played": 16,
         "gd": 7
@@ -801,35 +801,35 @@
       },
       {
         "name": "Man United",
-        "risk": 0.22337,
+        "risk": 0.22483,
         "points": 11,
         "played": 16,
         "gd": -14
       },
       {
         "name": "Newcastle",
-        "risk": 0.00248,
+        "risk": 0.00272,
         "points": 25,
         "played": 16,
         "gd": 4
       },
       {
         "name": "Nott'm Forest",
-        "risk": 0.05224,
+        "risk": 0.05257,
         "points": 18,
         "played": 16,
         "gd": -4
       },
       {
         "name": "Sunderland",
-        "risk": 0.33389,
+        "risk": 0.33536,
         "points": 14,
         "played": 16,
         "gd": -11
       },
       {
         "name": "Tottenham",
-        "risk": 0.05959,
+        "risk": 0.0604,
         "points": 20,
         "played": 16,
         "gd": 0
@@ -837,225 +837,225 @@
     ],
     "ranks": [
       0.0,
-      5e-05,
-      0.00018,
-      0.00064,
-      0.00152,
-      0.00315,
-      0.0064,
-      0.0103,
-      0.01804,
-      0.02817,
-      0.04518,
-      0.06483,
-      0.09148,
-      0.11447,
-      0.13259,
-      0.13492,
-      0.12471,
-      0.10321,
-      0.07517,
-      0.04499
+      2e-05,
+      0.00022,
+      0.00055,
+      0.00134,
+      0.00345,
+      0.0056,
+      0.01077,
+      0.01785,
+      0.02931,
+      0.04498,
+      0.06712,
+      0.0919,
+      0.11509,
+      0.13045,
+      0.13387,
+      0.12265,
+      0.10335,
+      0.07637,
+      0.04511
     ],
     "curve": [
       {
         "points": 22,
-        "count": 114,
+        "count": 105,
         "survival": 0.0
       },
       {
         "points": 23,
-        "count": 176,
+        "count": 171,
         "survival": 0.0
       },
       {
         "points": 24,
-        "count": 306,
+        "count": 305,
         "survival": 0.0
       },
       {
         "points": 25,
-        "count": 393,
+        "count": 412,
         "survival": 0.0
       },
       {
         "points": 26,
-        "count": 585,
+        "count": 612,
         "survival": 0.0
       },
       {
         "points": 27,
-        "count": 827,
-        "survival": 0.0012091898428053204
+        "count": 793,
+        "survival": 0.005044136191677175
       },
       {
         "points": 28,
-        "count": 1063,
-        "survival": 0.00658513640639699
+        "count": 1022,
+        "survival": 0.007827788649706457
       },
       {
         "points": 29,
-        "count": 1378,
-        "survival": 0.02539912917271408
+        "count": 1345,
+        "survival": 0.026022304832713755
       },
       {
         "points": 30,
-        "count": 1745,
-        "survival": 0.045845272206303724
+        "count": 1772,
+        "survival": 0.04740406320541761
       },
       {
         "points": 31,
-        "count": 2193,
-        "survival": 0.08071135430916553
+        "count": 2142,
+        "survival": 0.0919701213818861
       },
       {
         "points": 32,
-        "count": 2634,
-        "survival": 0.13971146545178437
+        "count": 2651,
+        "survival": 0.14635986420218786
       },
       {
         "points": 33,
-        "count": 3104,
-        "survival": 0.2419458762886598
+        "count": 3137,
+        "survival": 0.23334395919668474
       },
       {
         "points": 34,
-        "count": 3466,
-        "survival": 0.35487593768032316
+        "count": 3520,
+        "survival": 0.3417613636363636
       },
       {
         "points": 35,
-        "count": 4032,
-        "survival": 0.47643849206349204
+        "count": 4026,
+        "survival": 0.46646795827123694
       },
       {
         "points": 36,
-        "count": 4446,
-        "survival": 0.6167341430499326
+        "count": 4419,
+        "survival": 0.607377234668477
       },
       {
         "points": 37,
-        "count": 4814,
-        "survival": 0.73764021603656
+        "count": 4809,
+        "survival": 0.7325847369515491
       },
       {
         "points": 38,
-        "count": 5171,
-        "survival": 0.8358151228002321
+        "count": 5034,
+        "survival": 0.8285657528804132
       },
       {
         "points": 39,
-        "count": 5418,
-        "survival": 0.9102990033222591
+        "count": 5266,
+        "survival": 0.9046714774022028
       },
       {
         "points": 40,
-        "count": 5531,
-        "survival": 0.9589585969987344
+        "count": 5523,
+        "survival": 0.9545536845917074
       },
       {
         "points": 41,
-        "count": 5479,
-        "survival": 0.9770031027559773
+        "count": 5611,
+        "survival": 0.978791659240777
       },
       {
         "points": 42,
-        "count": 5438,
-        "survival": 0.9937477013607944
+        "count": 5507,
+        "survival": 0.991646994733975
       },
       {
         "points": 43,
-        "count": 5294,
-        "survival": 0.9971666037023045
+        "count": 5157,
+        "survival": 0.9974791545472174
       },
       {
         "points": 44,
-        "count": 4922,
-        "survival": 0.9987809833401057
+        "count": 5055,
+        "survival": 0.998813056379822
       },
       {
         "points": 45,
-        "count": 4729,
+        "count": 4773,
         "survival": 1.0
       },
       {
         "points": 46,
-        "count": 4283,
+        "count": 4223,
         "survival": 1.0
       },
       {
         "points": 47,
-        "count": 3816,
-        "survival": 0.9997379454926625
+        "count": 3926,
+        "survival": 1.0
       },
       {
         "points": 48,
-        "count": 3409,
+        "count": 3516,
         "survival": 1.0
       },
       {
         "points": 49,
-        "count": 3022,
+        "count": 2982,
         "survival": 1.0
       },
       {
         "points": 50,
-        "count": 2525,
+        "count": 2501,
         "survival": 1.0
       },
       {
         "points": 51,
-        "count": 2144,
+        "count": 2111,
         "survival": 1.0
       },
       {
         "points": 52,
-        "count": 1749,
+        "count": 1725,
         "survival": 1.0
       },
       {
         "points": 53,
-        "count": 1463,
+        "count": 1435,
         "survival": 1.0
       },
       {
         "points": 54,
-        "count": 1065,
+        "count": 1132,
         "survival": 1.0
       },
       {
         "points": 55,
-        "count": 843,
+        "count": 834,
         "survival": 1.0
       },
       {
         "points": 56,
-        "count": 661,
+        "count": 638,
         "survival": 1.0
       },
       {
         "points": 57,
-        "count": 467,
+        "count": 505,
         "survival": 1.0
       },
       {
         "points": 58,
-        "count": 359,
+        "count": 355,
         "survival": 1.0
       },
       {
         "points": 59,
-        "count": 270,
+        "count": 273,
         "survival": 1.0
       },
       {
         "points": 60,
-        "count": 167,
+        "count": 166,
         "survival": 1.0
       },
       {
         "points": 61,
-        "count": 133,
+        "count": 122,
         "survival": 1.0
       }
     ],
@@ -1064,321 +1064,321 @@
       41.0,
       50.0
     ],
-    "risk": 0.22337,
-    "points": 41.04214,
+    "risk": 0.22483,
+    "points": 41.06823,
     "criticality": [
       {
         "home": "Man United",
         "away": "Crystal Palace",
-        "win": 0.15674266206920212,
-        "draw": 0.26881775676925446,
-        "loss": 0.3582089552238806,
-        "criticality": 0.20146629315467846
-      },
-      {
-        "home": "Coventry",
-        "away": "Man United",
-        "win": 0.1429546582823101,
-        "draw": 0.24246758199847446,
-        "loss": 0.33702737940026073,
-        "criticality": 0.19407272111795063
-      },
-      {
-        "home": "Man United",
-        "away": "Sunderland",
-        "win": 0.149785085098591,
-        "draw": 0.2601062007536828,
-        "loss": 0.34287560059756933,
-        "criticality": 0.19309051549897832
+        "win": 0.15696011781427127,
+        "draw": 0.2705344146392181,
+        "loss": 0.36272186703625875,
+        "criticality": 0.20576174922198748
       },
       {
         "home": "Ipswich",
         "away": "Man United",
-        "win": 0.14695281782437747,
-        "draw": 0.24675829245786995,
-        "loss": 0.32965954802629427,
-        "criticality": 0.1827067302019168
+        "win": 0.14425627422974904,
+        "draw": 0.24834196640364042,
+        "loss": 0.3390037253156628,
+        "criticality": 0.19474745108591376
+      },
+      {
+        "home": "Coventry",
+        "away": "Man United",
+        "win": 0.1460486760284973,
+        "draw": 0.2446692311345396,
+        "loss": 0.3370313065806367,
+        "criticality": 0.19098263055213938
+      },
+      {
+        "home": "Man United",
+        "away": "Sunderland",
+        "win": 0.15348383020276868,
+        "draw": 0.25964256207331393,
+        "loss": 0.342912495963836,
+        "criticality": 0.18942866576106732
       },
       {
         "home": "Man United",
         "away": "Fulham",
-        "win": 0.15272520446388296,
-        "draw": 0.25671962215543154,
-        "loss": 0.3332037476188625,
-        "criticality": 0.18047854315497955
+        "win": 0.15168495450818073,
+        "draw": 0.2580042573526217,
+        "loss": 0.3406047432364243,
+        "criticality": 0.18891978872824358
       },
       {
         "home": "Sunderland",
         "away": "Man United",
-        "win": 0.13590862422997946,
-        "draw": 0.22951800023920585,
-        "loss": 0.3138470951414189,
-        "criticality": 0.17793847091143944
-      },
-      {
-        "home": "Man United",
-        "away": "Chelsea",
-        "win": 0.14844079458439685,
-        "draw": 0.24229644893851535,
-        "loss": 0.3108457069076824,
-        "criticality": 0.16240491232328552
+        "win": 0.1397217771674169,
+        "draw": 0.23034001043715627,
+        "loss": 0.314554909416238,
+        "criticality": 0.17483313224882108
       },
       {
         "home": "Man United",
         "away": "Everton",
-        "win": 0.15574043955127403,
-        "draw": 0.247267292912041,
-        "loss": 0.3171336733980854,
-        "criticality": 0.16139323384681137
+        "win": 0.15394362393801542,
+        "draw": 0.2564526659412405,
+        "loss": 0.317823016202742,
+        "criticality": 0.1638793922647266
       },
       {
         "home": "Man United",
         "away": "Nott'm Forest",
-        "win": 0.15290660702146788,
-        "draw": 0.24179357021996617,
-        "loss": 0.3136846896641415,
-        "criticality": 0.1607780826426736
+        "win": 0.1528395765293821,
+        "draw": 0.24392539356605064,
+        "loss": 0.3163768910680301,
+        "criticality": 0.16353731453864798
       },
       {
-        "home": "Tottenham",
-        "away": "Man United",
-        "win": 0.13818747349073943,
-        "draw": 0.22912293698810554,
-        "loss": 0.29458575040904356,
-        "criticality": 0.15639827691830413
-      },
-      {
-        "home": "Nott'm Forest",
-        "away": "Man United",
-        "win": 0.13449352415690397,
-        "draw": 0.22068706432357973,
-        "loss": 0.29064817357868716,
-        "criticality": 0.1561546494217832
+        "home": "Man United",
+        "away": "Chelsea",
+        "win": 0.15299191374663074,
+        "draw": 0.24571319091867036,
+        "loss": 0.313250068708584,
+        "criticality": 0.16025815496195328
       },
       {
         "home": "Man United",
         "away": "Newcastle",
-        "win": 0.15344925559722697,
-        "draw": 0.2386271507071435,
-        "loss": 0.30435168476170754,
-        "criticality": 0.15090242916448057
+        "win": 0.15093517924268818,
+        "draw": 0.24303308162531465,
+        "loss": 0.30743758058844217,
+        "criticality": 0.156502401345754
       },
       {
-        "home": "Man United",
-        "away": "Liverpool",
-        "win": 0.14601377439215277,
-        "draw": 0.22821704067321177,
-        "loss": 0.29684443529290644,
-        "criticality": 0.15083066090075367
+        "home": "Nott'm Forest",
+        "away": "Man United",
+        "win": 0.1361830260135345,
+        "draw": 0.22124566889208147,
+        "loss": 0.2914777878513146,
+        "criticality": 0.15529476183778013
+      },
+      {
+        "home": "Tottenham",
+        "away": "Man United",
+        "win": 0.1426014319809069,
+        "draw": 0.22516174228375985,
+        "loss": 0.29602585292448874,
+        "criticality": 0.15342442094358183
       },
       {
         "home": "Man United",
         "away": "Leeds",
-        "win": 0.1470295640639747,
-        "draw": 0.23663690355945213,
-        "loss": 0.2972868001997448,
-        "criticality": 0.1502572361357701
+        "win": 0.1483180822270911,
+        "draw": 0.23534614456862588,
+        "loss": 0.2993311497068619,
+        "criticality": 0.1510130674797708
       },
       {
         "home": "Man United",
-        "away": "Hull",
-        "win": 0.14384087791495198,
-        "draw": 0.22916837361736994,
-        "loss": 0.29381706693919263,
-        "criticality": 0.14997618902424065
+        "away": "Liverpool",
+        "win": 0.14658235785953178,
+        "draw": 0.23295208387488087,
+        "loss": 0.2974693370594628,
+        "criticality": 0.15088697919993105
       },
       {
         "home": "Man United",
         "away": "Brighton",
-        "win": 0.1374455458046594,
-        "draw": 0.2204052463426938,
-        "loss": 0.28607356177302734,
-        "criticality": 0.14862801596836794
-      },
-      {
-        "home": "Bournemouth",
-        "away": "Man United",
-        "win": 0.13290256759054583,
-        "draw": 0.218531711153259,
-        "loss": 0.27981951080076767,
-        "criticality": 0.14691694321022183
-      },
-      {
-        "home": "Brentford",
-        "away": "Man United",
-        "win": 0.12733264512030493,
-        "draw": 0.21194016025195683,
-        "loss": 0.2734532063205757,
-        "criticality": 0.14612056120027075
-      },
-      {
-        "home": "Brighton",
-        "away": "Man United",
-        "win": 0.12388349514563107,
-        "draw": 0.2002480442663614,
-        "loss": 0.2667362584708057,
-        "criticality": 0.1428527633251746
+        "win": 0.1387682652382009,
+        "draw": 0.22102094462816926,
+        "loss": 0.28735094171403097,
+        "criticality": 0.14858267647583007
       },
       {
         "home": "Aston Villa",
         "away": "Man United",
-        "win": 0.13441453368637835,
-        "draw": 0.20871727365803716,
-        "loss": 0.2753695240644779,
-        "criticality": 0.14095499037809955
+        "win": 0.1319497625976413,
+        "draw": 0.21032018016253795,
+        "loss": 0.27574918627707734,
+        "criticality": 0.14379942367943604
+      },
+      {
+        "home": "Man United",
+        "away": "Hull",
+        "win": 0.14798464491362764,
+        "draw": 0.23236685173761054,
+        "loss": 0.2916231034043096,
+        "criticality": 0.14363845849068194
       },
       {
         "home": "Man United",
         "away": "Arsenal",
-        "win": 0.12972787951394832,
-        "draw": 0.20683445139795598,
-        "loss": 0.2703383133947112,
-        "criticality": 0.1406104338807629
+        "win": 0.12918334326833006,
+        "draw": 0.20861926983255558,
+        "loss": 0.2724129098360656,
+        "criticality": 0.14322956656773553
+      },
+      {
+        "home": "Brighton",
+        "away": "Man United",
+        "win": 0.12671069001818355,
+        "draw": 0.2023712769517617,
+        "loss": 0.2681447108361262,
+        "criticality": 0.14143402081794262
+      },
+      {
+        "home": "Brentford",
+        "away": "Man United",
+        "win": 0.13348460545362076,
+        "draw": 0.20988461718129583,
+        "loss": 0.2748906320712023,
+        "criticality": 0.14140602661758153
+      },
+      {
+        "home": "Bournemouth",
+        "away": "Man United",
+        "win": 0.13956010438201105,
+        "draw": 0.21614947348802535,
+        "loss": 0.2799453407028207,
+        "criticality": 0.14038523632080963
       },
       {
         "home": "Man City",
         "away": "Man United",
-        "win": 0.12419293581466008,
-        "draw": 0.19352150238915436,
-        "loss": 0.26057479039184533,
-        "criticality": 0.13638185457718527
+        "win": 0.1257213742516585,
+        "draw": 0.19232873714160648,
+        "loss": 0.2633144991532532,
+        "criticality": 0.13759312490159473
       }
     ],
     "scenarios": [
       {
         "scenario": "WWW",
-        "count": 5252,
-        "risk": 0.04150799695354151
+        "count": 5305,
+        "risk": 0.04505183788878417
       },
       {
         "scenario": "WWD",
-        "count": 5197,
-        "risk": 0.07831441216086203
+        "count": 5120,
+        "risk": 0.0833984375
       },
       {
         "scenario": "WWL",
-        "count": 13735,
-        "risk": 0.1215143793228977
+        "count": 13791,
+        "risk": 0.12305126531796098
       },
       {
         "scenario": "WDW",
-        "count": 2209,
-        "risk": 0.08963331824354911
+        "count": 2185,
+        "risk": 0.08832951945080092
       },
       {
         "scenario": "WDD",
-        "count": 2264,
-        "risk": 0.15768551236749118
+        "count": 2214,
+        "risk": 0.16079494128274616
       },
       {
         "scenario": "WDL",
-        "count": 6080,
-        "risk": 0.2274671052631579
+        "count": 5968,
+        "risk": 0.2168230563002681
       },
       {
         "scenario": "WLW",
-        "count": 2248,
-        "risk": 0.1472419928825623
+        "count": 2387,
+        "risk": 0.14453288646837034
       },
       {
         "scenario": "WLD",
-        "count": 2198,
-        "risk": 0.2283894449499545
+        "count": 2238,
+        "risk": 0.22609472743521
       },
       {
         "scenario": "WLL",
-        "count": 6420,
-        "risk": 0.297196261682243
+        "count": 6415,
+        "risk": 0.2986749805144193
       },
       {
         "scenario": "DWW",
-        "count": 2530,
-        "risk": 0.08735177865612648
+        "count": 2591,
+        "risk": 0.08838286375916635
       },
       {
         "scenario": "DWD",
-        "count": 2558,
-        "risk": 0.14386239249413604
+        "count": 2607,
+        "risk": 0.14806290755657844
       },
       {
         "scenario": "DWL",
-        "count": 7098,
-        "risk": 0.20061989292758522
+        "count": 6958,
+        "risk": 0.2043690715722909
       },
       {
         "scenario": "DDW",
-        "count": 1120,
-        "risk": 0.16160714285714287
+        "count": 1096,
+        "risk": 0.18156934306569342
       },
       {
         "scenario": "DDD",
-        "count": 1131,
-        "risk": 0.2723253757736516
+        "count": 1140,
+        "risk": 0.24298245614035088
       },
       {
         "scenario": "DDL",
-        "count": 3305,
-        "risk": 0.3255673222390318
+        "count": 3169,
+        "risk": 0.33543704638687283
       },
       {
         "scenario": "DLW",
-        "count": 1157,
-        "risk": 0.23595505617977527
+        "count": 1183,
+        "risk": 0.24429416737109044
       },
       {
         "scenario": "DLD",
-        "count": 1256,
-        "risk": 0.3184713375796178
+        "count": 1236,
+        "risk": 0.3268608414239482
       },
       {
         "scenario": "DLL",
-        "count": 3485,
-        "risk": 0.42037302725968434
+        "count": 3396,
+        "risk": 0.4219670200235571
       },
       {
         "scenario": "LWW",
-        "count": 3165,
-        "risk": 0.11974723538704582
+        "count": 3175,
+        "risk": 0.1294488188976378
       },
       {
         "scenario": "LWD",
-        "count": 3247,
-        "risk": 0.21096396673852788
+        "count": 3246,
+        "risk": 0.2134935304990758
       },
       {
         "scenario": "LWL",
-        "count": 9099,
-        "risk": 0.26376524892845365
+        "count": 9434,
+        "risk": 0.26627093491626036
       },
       {
         "scenario": "LDW",
-        "count": 1412,
-        "risk": 0.2131728045325779
+        "count": 1426,
+        "risk": 0.1956521739130435
       },
       {
         "scenario": "LDD",
-        "count": 1506,
-        "risk": 0.3193891102257636
+        "count": 1468,
+        "risk": 0.33446866485013627
       },
       {
         "scenario": "LDL",
-        "count": 4325,
-        "risk": 0.41364161849710984
+        "count": 4331,
+        "risk": 0.4199953821288386
       },
       {
         "scenario": "LLW",
-        "count": 1507,
-        "risk": 0.298606502986065
+        "count": 1550,
+        "risk": 0.29935483870967744
       },
       {
         "scenario": "LLD",
-        "count": 1607,
-        "risk": 0.42937149968886124
+        "count": 1648,
+        "risk": 0.4205097087378641
       },
       {
         "scenario": "LLL",
-        "count": 4889,
-        "risk": 0.5058294129678871
+        "count": 4723,
+        "risk": 0.517891170865975
       }
     ]
   }
