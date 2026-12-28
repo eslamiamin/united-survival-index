@@ -3,10 +3,6 @@
     "fixtures": [
       [
         "Man United",
-        "Nott'm Forest"
-      ],
-      [
-        "Man United",
         "Sunderland"
       ],
       [
@@ -542,148 +538,54 @@
     ],
     "scenarios": [
       {
-        "scenario": "WWW",
-        "count": 4750,
-        "risk": 0.04484210526315789
+        "scenario": "WW",
+        "count": 10383,
+        "risk": 0.07502648560146394
       },
       {
-        "scenario": "WWD",
-        "count": 5019,
-        "risk": 0.07850169356445508
+        "scenario": "WD",
+        "count": 11128,
+        "risk": 0.123921639108555
       },
       {
-        "scenario": "WWL",
-        "count": 14022,
-        "risk": 0.10690343745542719
+        "scenario": "WL",
+        "count": 30832,
+        "risk": 0.16048261546445253
       },
       {
-        "scenario": "WDW",
-        "count": 2184,
-        "risk": 0.08974358974358974
+        "scenario": "DW",
+        "count": 4713,
+        "risk": 0.13155102906853383
       },
       {
-        "scenario": "WDD",
-        "count": 2344,
-        "risk": 0.15443686006825938
+        "scenario": "DD",
+        "count": 5128,
+        "risk": 0.21372854914196568
       },
       {
-        "scenario": "WDL",
-        "count": 6275,
-        "risk": 0.17864541832669323
+        "scenario": "DL",
+        "count": 13784,
+        "risk": 0.2481137550783517
       },
       {
-        "scenario": "WLW",
-        "count": 2214,
-        "risk": 0.12917795844625113
+        "scenario": "LW",
+        "count": 4820,
+        "risk": 0.17987551867219917
       },
       {
-        "scenario": "WLD",
-        "count": 2326,
-        "risk": 0.20077386070507308
+        "scenario": "LD",
+        "count": 5126,
+        "risk": 0.2637534139680062
       },
       {
-        "scenario": "WLL",
-        "count": 6448,
-        "risk": 0.2396091811414392
-      },
-      {
-        "scenario": "DWW",
-        "count": 2450,
-        "risk": 0.08326530612244898
-      },
-      {
-        "scenario": "DWD",
-        "count": 2699,
-        "risk": 0.14338643942200816
-      },
-      {
-        "scenario": "DWL",
-        "count": 7418,
-        "risk": 0.18333782690752223
-      },
-      {
-        "scenario": "DDW",
-        "count": 1084,
-        "risk": 0.13745387453874539
-      },
-      {
-        "scenario": "DDD",
-        "count": 1224,
-        "risk": 0.23366013071895425
-      },
-      {
-        "scenario": "DDL",
-        "count": 3252,
-        "risk": 0.2742927429274293
-      },
-      {
-        "scenario": "DLW",
-        "count": 1146,
-        "risk": 0.19720767888307156
-      },
-      {
-        "scenario": "DLD",
-        "count": 1262,
-        "risk": 0.29160063391442154
-      },
-      {
-        "scenario": "DLL",
-        "count": 3314,
-        "risk": 0.34007242003621
-      },
-      {
-        "scenario": "LWW",
-        "count": 3183,
-        "risk": 0.1137291863022306
-      },
-      {
-        "scenario": "LWD",
-        "count": 3410,
-        "risk": 0.175366568914956
-      },
-      {
-        "scenario": "LWL",
-        "count": 9392,
-        "risk": 0.22242333901192504
-      },
-      {
-        "scenario": "LDW",
-        "count": 1445,
-        "risk": 0.1903114186851211
-      },
-      {
-        "scenario": "LDD",
-        "count": 1560,
-        "risk": 0.28717948717948716
-      },
-      {
-        "scenario": "LDL",
-        "count": 4257,
-        "risk": 0.33051444679351655
-      },
-      {
-        "scenario": "LLW",
-        "count": 1460,
-        "risk": 0.24315068493150685
-      },
-      {
-        "scenario": "LLD",
-        "count": 1538,
-        "risk": 0.3361508452535761
-      },
-      {
-        "scenario": "LLL",
-        "count": 4324,
-        "risk": 0.4081868640148011
+        "scenario": "LL",
+        "count": 14086,
+        "risk": 0.3149936106772682
       }
     ]
   },
   "True": {
     "fixtures": [
-      [
-        "Man United",
-        "Nott'm Forest"
-      ],
       [
         "Man United",
         "Sunderland"
@@ -1246,139 +1148,49 @@
     ],
     "scenarios": [
       {
-        "scenario": "WWW",
-        "count": 5305,
-        "risk": 0.04505183788878417
+        "scenario": "WW",
+        "count": 11071,
+        "risk": 0.07939662180471502
       },
       {
-        "scenario": "WWD",
+        "scenario": "WD",
+        "count": 10973,
+        "risk": 0.1372459673744646
+      },
+      {
+        "scenario": "WL",
+        "count": 30183,
+        "risk": 0.18656197197097704
+      },
+      {
+        "scenario": "DW",
+        "count": 4707,
+        "risk": 0.14255364350966646
+      },
+      {
+        "scenario": "DD",
+        "count": 4822,
+        "risk": 0.23309829946080465
+      },
+      {
+        "scenario": "DL",
+        "count": 13468,
+        "risk": 0.3100683100683101
+      },
+      {
+        "scenario": "LW",
         "count": 5120,
-        "risk": 0.0833984375
+        "risk": 0.214453125
       },
       {
-        "scenario": "WWL",
-        "count": 13791,
-        "risk": 0.12305126531796098
+        "scenario": "LD",
+        "count": 5122,
+        "risk": 0.31296368606013275
       },
       {
-        "scenario": "WDW",
-        "count": 2185,
-        "risk": 0.08832951945080092
-      },
-      {
-        "scenario": "WDD",
-        "count": 2214,
-        "risk": 0.16079494128274616
-      },
-      {
-        "scenario": "WDL",
-        "count": 5968,
-        "risk": 0.2168230563002681
-      },
-      {
-        "scenario": "WLW",
-        "count": 2387,
-        "risk": 0.14453288646837034
-      },
-      {
-        "scenario": "WLD",
-        "count": 2238,
-        "risk": 0.22609472743521
-      },
-      {
-        "scenario": "WLL",
-        "count": 6415,
-        "risk": 0.2986749805144193
-      },
-      {
-        "scenario": "DWW",
-        "count": 2591,
-        "risk": 0.08838286375916635
-      },
-      {
-        "scenario": "DWD",
-        "count": 2607,
-        "risk": 0.14806290755657844
-      },
-      {
-        "scenario": "DWL",
-        "count": 6958,
-        "risk": 0.2043690715722909
-      },
-      {
-        "scenario": "DDW",
-        "count": 1096,
-        "risk": 0.18156934306569342
-      },
-      {
-        "scenario": "DDD",
-        "count": 1140,
-        "risk": 0.24298245614035088
-      },
-      {
-        "scenario": "DDL",
-        "count": 3169,
-        "risk": 0.33543704638687283
-      },
-      {
-        "scenario": "DLW",
-        "count": 1183,
-        "risk": 0.24429416737109044
-      },
-      {
-        "scenario": "DLD",
-        "count": 1236,
-        "risk": 0.3268608414239482
-      },
-      {
-        "scenario": "DLL",
-        "count": 3396,
-        "risk": 0.4219670200235571
-      },
-      {
-        "scenario": "LWW",
-        "count": 3175,
-        "risk": 0.1294488188976378
-      },
-      {
-        "scenario": "LWD",
-        "count": 3246,
-        "risk": 0.2134935304990758
-      },
-      {
-        "scenario": "LWL",
-        "count": 9434,
-        "risk": 0.26627093491626036
-      },
-      {
-        "scenario": "LDW",
-        "count": 1426,
-        "risk": 0.1956521739130435
-      },
-      {
-        "scenario": "LDD",
-        "count": 1468,
-        "risk": 0.33446866485013627
-      },
-      {
-        "scenario": "LDL",
-        "count": 4331,
-        "risk": 0.4199953821288386
-      },
-      {
-        "scenario": "LLW",
-        "count": 1550,
-        "risk": 0.29935483870967744
-      },
-      {
-        "scenario": "LLD",
-        "count": 1648,
-        "risk": 0.4205097087378641
-      },
-      {
-        "scenario": "LLL",
-        "count": 4723,
-        "risk": 0.517891170865975
+        "scenario": "LL",
+        "count": 14534,
+        "risk": 0.3987202421907252
       }
     ]
   }
